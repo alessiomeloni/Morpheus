@@ -20,11 +20,11 @@ His memory is in `MpDb.sqlite3`, in Italian and with bad words.
 
 - The code: nothing. `requirements.txt` asks for ChatterBot 0.8.7 and Python 3.8, because Morpheus does not like modern things.
 
-The first commit is the code as I wrote it, without keys and personal data. The second commit is the small push that it needed to start again.
+The first commit is the code as I wrote it. The second commit is the small push that it needed to start again.
 
 ## Vintage code, handle with care
 
-I wrote this in 2018, when I was a kid with a lot of enthusiasm and very little experience.
+I wrote this in 2018, with a lot of enthusiasm, some experience and still a lot to learn.
 No AI, no autocomplete that thinks for you: only me, a search engine and too many `print()`.
 
 It is not perfect. There are strange names, brave decisions and comments that I would not write today.
